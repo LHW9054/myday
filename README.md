@@ -8,6 +8,7 @@
 
 | | |
 |---|---|
+| **練習した技術** | JavaScript だけの SPA、多言語対応、メール送信、ログ設計 |
 | **期間** | 2026.11 |
 | **人数** | 個人プロジェクト |
 | **技術** | Java 17, Spring Boot 4, JdbcTemplate, MySQL, JavaScript |
@@ -53,6 +54,7 @@ http://localhost:8090 を開き、ログイン画面の体験アカウントか�
 
 | | |
 |---|---|
+| **연습한 기술** | JavaScript만 쓴 SPA, 다국어, 메일 발송, 로그 설계 |
 | **기간** | 2026.11 |
 | **인원** | 개인 프로젝트 |
 | **기술** | Java 17, Spring Boot 4, JdbcTemplate, MySQL, JavaScript |
